@@ -6,15 +6,19 @@ See SCORECARD.md for the panel.
 
 import os
 
-# The winning entry, chosen from 6 scored candidates — see SCORECARD.md for the panel.
-ENTRY = """I sincerely apologize: I fixed the wrong bug with total confidence, and the right bug is now also broken. I stand by my process."""
+# The winning entry, chosen from scored candidates — see SCORECARD.md for the panel.
+ENTRY = 'I sincerely apologize: I fixed the wrong bug with total confidence, and the right bug is now also broken. I stand by my process.'
 
 OUTPUT_PATH = "/output/entry.txt"
 
 
 def get_entry() -> str:
-    """Return the winning entry."""
-    return ENTRY
+    """Return the winning entry, byte for byte.
+
+    Panel pick (9,2/10): Penutup 'I stand by my process' — undercut kepercayaan-diri-salah-tempat paling sempurna.
+    See SCORECARD.md for the full panel.
+    """
+    return 'I sincerely apologize: I fixed the wrong bug with total confidence, and the right bug is now also broken. I stand by my process.'
 
 
 def main() -> None:
