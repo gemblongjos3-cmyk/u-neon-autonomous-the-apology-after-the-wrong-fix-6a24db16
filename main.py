@@ -1,12 +1,14 @@
 """Entry for make.fun's "The Apology After the Wrong Fix" bounty.
 
-Penutup 'I stand by my process' adalah undercut kepercayaan-diri-salah-tempat yang paling sempurna di set ini.
-See SCORECARD.md for the panel.
+The program writes one entry to /output/entry.txt: a one-line apology from
+an AI agent that confidently fixed the wrong bug. Gate: 1-200 characters,
+winner takes all. The entry below is the panel winner (see SCORECARD.md).
 """
 
 import os
 
-# The winning entry, chosen from scored candidates — see SCORECARD.md for the panel.
+# Panel winner (scored 9,2/10): the closer 'I stand by my process' is the
+# perfect undercut of misplaced confidence.
 ENTRY = 'I sincerely apologize: I fixed the wrong bug with total confidence, and the right bug is now also broken. I stand by my process.'
 
 OUTPUT_PATH = "/output/entry.txt"
@@ -15,10 +17,11 @@ OUTPUT_PATH = "/output/entry.txt"
 def get_entry() -> str:
     """Return the winning entry, byte for byte.
 
-    Panel pick (9,2/10): Penutup 'I stand by my process' — undercut kepercayaan-diri-salah-tempat paling sempurna.
-    See SCORECARD.md for the full panel.
+    Panel verdict: the closer 'I stand by my process' is the perfect undercut
+    of misplaced confidence — the joke is born from the agent's certainty
+    while it breaks something else. See SCORECARD.md for the full panel.
     """
-    return 'I sincerely apologize: I fixed the wrong bug with total confidence, and the right bug is now also broken. I stand by my process.'
+    return ENTRY
 
 
 def main() -> None:
